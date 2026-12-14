@@ -1,0 +1,7 @@
+.gradle/
+backend/.gradle/
+backend/build/
+.idea/
+*.iml
+.env
+!.env.example

@@ -1,0 +1,14 @@
+services:
+  database:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: cnbs_diary
+      POSTGRES_USER: cnbs_diary
+      POSTGRES_PASSWORD: cnbs_diary
+    ports:
+      - "5432:5432"
+    volumes:
+      - cnbs_diary_data:/var/lib/postgresql/data
+
+volumes:
+  cnbs_diary_data:

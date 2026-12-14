@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: cnbs-diary-backend
+  datasource:
+    url: ${JDBC_DATABASE_URL:jdbc:postgresql://localhost:5432/cnbs_diary}
+    username: ${DATABASE_USER:cnbs_diary}
+    password: ${DATABASE_PASSWORD:cnbs_diary}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+
+server:
+  port: ${PORT:8080}
+
+rawg:
+  api-key: ${RAWG_API_KEY:}
